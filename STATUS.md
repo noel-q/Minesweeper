@@ -2,22 +2,29 @@
 
 - ID: P17
 - Tier: C
-- Status: Done
-- Last updated: 2026-10-12
+- Status: Closed
+- Last updated: 2026-12-20
 - Definition of done: A classic, dependency-free browser Minesweeper game built in HTML, CSS, and vanilla JavaScript that allows players to reveal tiles, place flags, and clear the board without build tools or external dependencies.
 
 ## Done so far
 - Browser game complete.
 
 ## Left
-- Maintenance unknown.
+- None. Closed by Noel on 2026-12-20 ("put it away"). No further maintenance planned.
 
 ## Blocker
 - None.
 
 ## Next action
-- Confirm and run the close-out checklist.
+- None. Merge this close-out PR, then the GitHub repo can be archived (read-only).
 - Due: none
 
 ## Human-only tail
-- Approve any commit, push, deploy, publish or spend.
+- None.
+
+## Close-out (2026-12-20)
+- Definition of done: game is complete and playable from index.html; no build step.
+- Branches: only main; no stashes; no tags (not a shipped release).
+- Hosting and secrets: no GitHub Pages, no Actions workflows, no domain, no keys.
+- README: credit line updated from qhedroid to noel-q.
+- Public copy: not listed in the portfolio.
