@@ -23,7 +23,7 @@
 - None.
 
 ## Close-out (2026-12-20)
-- Definition of done: game is complete and playable from index.html; no build step.
+- Definition of done: checked 2026-12-20 in a browser served locally; the board renders, a tile click reveals and the score updates, no console errors.
 - Branches: only main; no stashes; no tags (not a shipped release).
 - Hosting and secrets: no GitHub Pages, no Actions workflows, no domain, no keys.
 - README: credit line updated from qhedroid to noel-q.
