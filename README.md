@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/minesweeper-banner-1280x320.png" alt="Minesweeper — qhedroid" width="100%" />
+  <img src="./assets/minesweeper-banner-1280x320.png" alt="Minesweeper — noel-q" width="100%" />
 </div>
 
 <br>
@@ -23,5 +23,5 @@ Clone the repo and open `index.html` in a browser. No build step, no dependencie
 ---
 
 <div align="center">
-  <sub>qhedroid · part of the <a href="https://www.linkedin.com/in/noelquadri2001">Noel Quadri</a> portfolio</sub>
+  <sub>noel-q · part of the <a href="https://www.linkedin.com/in/noelquadri2001">Noel Quadri</a> portfolio</sub>
 </div>
